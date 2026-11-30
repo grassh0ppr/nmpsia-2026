@@ -18,6 +18,34 @@ class ActiveProcurements extends HTMLElement {
           </thead>
           <tbody>
           <tr>
+            <td>&mdash;</td>
+            <td>RFP# 342-2027-03</td>
+            <td>
+              <a href="/docs/RFP 342-2027-03 Workers’ Compensation Third-Party Dedicated Claims Administration Services Questions and Answers.docx" target="_blank">RFP# 342-2027-03 Workers' Compensation Third-Party Claims Administration Services - Questions and Answers</a>
+            </td>
+          </tr>
+          <tr>
+            <td>12/10/2026</td>
+            <td>RFP# 342-2027-03</td>
+            <td>
+              <a href="/docs/NMPSIA - WC - RFP - Open Claims post.xlsx" target="_blank">RFP# 342-2027-03 Workers' Compensation Third-Party Claims Administration Services - Open Claims</a>
+            </td>
+          </tr>
+          <tr>
+            <td>12/10/2026</td>
+            <td>RFP# 342-2027-03</td>
+            <td>
+              <a href="/docs/NMPSIA - WC - RFP - All Claims 5 years post.xlsx" target="_blank">RFP# 342-2027-03 Workers' Compensation Third-Party Claims Administration Services - All Claims (Last 5 Years)</a>
+            </td>
+          </tr>
+          <tr>
+            <td>&mdash;</td>
+            <td>RFP# 342-2027-08</td>
+            <td>
+              <a href="/docs/Questions and answers for RFP 342-2027-08 PL.docx" target="_blank">RFP# 342-2027-08 Property and Liability Claims Administration Services - Questions and Answers</a>
+            </td>
+          </tr>
+          <tr>
             <td>12/10/2026</td>
             <td>RFP# 342-2027-03</td>
             <td>
