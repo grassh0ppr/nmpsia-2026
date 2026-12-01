@@ -21,7 +21,7 @@ class ActiveProcurements extends HTMLElement {
             <td>&mdash;</td>
             <td>RFP# 342-2027-03</td>
             <td>
-              <a href="/docs/RFP 342-2027-03 Workers’ Compensation Third-Party Dedicated Claims Administration Services Questions and Answers.docx" target="_blank">RFP# 342-2027-03 Workers' Compensation Third-Party Claims Administration Services - Questions and Answers</a>
+              <a href="/docs/RFP 342-2027-03 Workers Compensation Third-Party Dedicated Claims Administration Services Questions and Answers.docx" target="_blank">RFP# 342-2027-03 Workers' Compensation Third-Party Claims Administration Services - Questions and Answers</a>
             </td>
           </tr>
           <tr>
