@@ -111,6 +111,7 @@ class CarrierContacts extends HTMLElement {
                   </div>
                 </div>
 
+                <!-- Lantern unpublished 1 Dec 2026. New cases are closed. Restore this card to show it again.
                 <div class="carrier-card">
                   <div class="carrier-header">
                     <img src="images/lantern_logo.png" alt="Lantern" />
@@ -131,6 +132,7 @@ class CarrierContacts extends HTMLElement {
                     </a>
                   </div>
                 </div>
+                -->
               </div>
             </div>
 

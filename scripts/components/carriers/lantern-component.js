@@ -1,3 +1,7 @@
+// Lantern unpublished 1 Dec 2026. New cases are closed.
+// The script tag and modal on benefits.html are commented out, so this
+// component is not loaded. Leave this file in place and restore those
+// comments to show Lantern again. Service was scheduled through February 2027.
 class LanternBenefits extends HTMLElement {
   connectedCallback() {
     this.innerHTML = /*html*/ `

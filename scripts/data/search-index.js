@@ -671,6 +671,7 @@ var SEARCH_INDEX = [
       "contact lenses",
     ],
   },
+  /* Lantern unpublished 1 Dec 2026. New cases are closed. Restore this entry to show it in search again.
   {
     url: "benefits.html#carriers-grid",
     title: "Lantern (SurgeryPlus) | Surgery Benefit",
@@ -686,4 +687,5 @@ var SEARCH_INDEX = [
       "surgery program",
     ],
   },
+  */
 ];

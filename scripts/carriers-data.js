@@ -39,6 +39,7 @@ const carriersData = [
     modalId: "presMedicalModal",
     componentTag: "presbyterian-info",
   },
+  /* Lantern unpublished 1 Dec 2026. New cases are closed. Restore this object to show it again.
   {
     id: "lantern",
     name: "Lantern",
@@ -57,6 +58,7 @@ const carriersData = [
     modalId: "lanternModal",
     componentTag: "lantern-info",
   },
+  */
   {
     id: "express-scripts",
     name: "Express Scripts",
