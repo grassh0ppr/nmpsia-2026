@@ -63,6 +63,65 @@ const homepageNews = [
 
   //Wellness events and flyer materials go here
 
+  // December wellness webinars and cooking show
+  {
+    date: {
+      day: "8",
+      month: "December",
+    },
+    title: "Webinar - The Power of Social Connection",
+    description:
+      "Join this wellness webinar on the power of social connection. View the flyer for details and registration information.",
+    linkHref: "/wellness/2026/December/The_Power_of_Social_Connection.pdf",
+    linkText: "View flyer",
+  },
+  {
+    date: {
+      day: "14",
+      month: "December",
+    },
+    title: "Webinar - How Alcohol Affects Health",
+    description:
+      "Learn how alcohol affects your health. View the flyer for details and registration information.",
+    linkHref: "/wellness/2026/December/How_Alcohol_Affects_Health.pdf",
+    linkText: "View flyer",
+  },
+  {
+    date: {
+      day: "16",
+      month: "December",
+    },
+    title: "TSG Webinar - Vitamin Awe: 20 Minutes to a Healthier You",
+    description:
+      "Spend 20 minutes exploring how awe can support a healthier you. View the flyer for details and registration information.",
+    linkHref:
+      "/wellness/2026/December/December_Wellness_2026_Webinars_TSG_12.pdf",
+    linkText: "View flyer",
+  },
+  {
+    date: {
+      day: "16",
+      month: "December",
+    },
+    title: "Webinar - Fighting Inflammation with Food",
+    description:
+      "Learn how food choices can help fight inflammation. View the flyer for details and registration information.",
+    linkHref: "/wellness/2026/December/Fighting_Inflammation_with_Food.pdf",
+    linkText: "View flyer",
+  },
+  {
+    date: {
+      day: "17",
+      month: "December",
+    },
+    title:
+      "Cooking Show - Less Stress, More Stew: Easy Eats for a Healthy Holiday",
+    description:
+      "Join this month's cooking show for easy, healthy holiday meals. View the flyer for details.",
+    linkHref: "/wellness/2026/December/12_December_Cooking_Show_2026.pdf",
+    linkText: "View flyer",
+  },
+
   // ongoing promotions
   {
     date: {

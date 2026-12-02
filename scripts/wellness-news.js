@@ -1,5 +1,75 @@
 // Wellness Communications Data object
 const monthlyNewsKits = {
+  "December 2026": [
+    {
+      name: "NMPSIA Work and Well-Being Newsletter",
+      url: "/wellness/2026/December/NMPSIA_December_2026_WWB_News.pdf",
+    },
+    {
+      name: "NMPSIA December 2026 Newsletter",
+      url: "/wellness/2026/December/NMPSIA_December_2026_Newsletter.pdf",
+    },
+    {
+      name: "Life on Mindfulness - NMPSIA",
+      url: "/wellness/2026/December/Life_on_Mindfulness_NMPSIA.pdf",
+    },
+    {
+      name: "NMPSIA Walking Into Mindfulness - A 3-Part Online Program",
+      url: "/wellness/2026/December/NMPSIA_Walking_Into_Mindfulness.pdf",
+    },
+    {
+      name: "Nations Nutrition - Three Easy and Healthy Mocktails",
+      url: "/wellness/2026/December/Nations_Nutrition_December_2026_Article.pdf",
+    },
+    {
+      name: "Presbyterian Fitness Pass Membership",
+      url: "/wellness/2026/December/Presbyterian_Fitness_Pass.pdf",
+    },
+    {
+      name: "Well Balanced - Holiday Stress: Making the Holidays Feel More Manageable",
+      url: "/wellness/2026/December/WELCOA_Well_Balanced_December.pdf",
+    },
+    {
+      name: "Observance Poster - Vitamin Awe: Nature as a Nervous System Reset",
+      url: "/wellness/2026/December/12_December_Observance_2026.pdf",
+    },
+    {
+      name: "Observance Poster (Español) - Vitamina Asombro: La Naturaleza como Reinicio del Sistema Nervioso",
+      url: "/wellness/2026/December/12_December_Observance_2026_SP.pdf",
+    },
+    {
+      name: "BCBS Fitness Program",
+      url: "/wellness/2026/December/BCBS_Fitness_Program.pdf",
+    },
+    {
+      name: "Full Body Workplace 6-Week Stretching Program",
+      url: "/wellness/2026/December/Full_Body_Workplace_Stretching_Program.pdf",
+    },
+    {
+      name: "Omada Weight Management Program",
+      url: "/wellness/2026/December/Omada_Weight_Management.pdf",
+    },
+    {
+      name: "December 8 Webinar - The Power of Social Connection",
+      url: "/wellness/2026/December/The_Power_of_Social_Connection.pdf",
+    },
+    {
+      name: "December 14 Webinar(s) - How Alcohol Affects Health",
+      url: "/wellness/2026/December/How_Alcohol_Affects_Health.pdf",
+    },
+    {
+      name: "December 16 Webinar - Vitamin Awe: 20 Minutes to a Healthier You",
+      url: "/wellness/2026/December/December_Wellness_2026_Webinars_TSG_12.pdf",
+    },
+    {
+      name: "December 16 Webinar(s) - Fighting Inflammation with Food",
+      url: "/wellness/2026/December/Fighting_Inflammation_with_Food.pdf",
+    },
+    {
+      name: "December 17 Cooking Show - Less Stress, More Stew: Easy Eats for a Healthy Holiday",
+      url: "/wellness/2026/December/12_December_Cooking_Show_2026.pdf",
+    },
+  ],
   "November 2026": [
     {
       name: "November 2026 Work and Well-Being Newsletter",
