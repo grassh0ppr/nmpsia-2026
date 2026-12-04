@@ -21,8 +21,8 @@ class BoardMeetingMinutes extends HTMLElement {
                          <ul class="content-list">
                             <li>
                                 <i class="bx bxs-file-pdf"></i>
-                                <a target="_blank" href="/nmpsiadownload/202611/minutes/DRAFT_Board_meeting_minutes.pdf">
-                                    November 2026 (DRAFT)</a>
+                                <a target="_blank" href="/nmpsiadownload/202611/minutes/Board_Meeting_Minutes.pdf">
+                                    November 2026</a>
                             </li>
                             <li>
                                 <i class="bx bxs-file-pdf"></i>

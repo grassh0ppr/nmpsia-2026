@@ -20,6 +20,20 @@ class BoardMeetingPackets extends HTMLElement {
                 aria-labelledby="headingBMP2026" data-bs-parent="#accordionBMP">
                 <div class="accordion-body">
                     <ul class="content-list">
+                        <!-- December 2026 -->
+                        <li>
+                            <i class="bx bxs-file-pdf"></i>
+                            <a href="/nmpsiadownload/202612/packets/Board_Meeting_Packet.pdf"
+                                target="_blank">
+                                December 2026</a>
+                        </li>
+                        <!-- November 2026 -->
+                        <li>
+                            <i class="bx bxs-file-pdf"></i>
+                            <a href="/nmpsiadownload/202611/packets/Board_Meeting_Packet.pdf"
+                                target="_blank">
+                                November 2026</a>
+                        </li>
                         <!-- October 2026 -->
                         <li>
                             <i class="bx bxs-file-pdf"></i>
