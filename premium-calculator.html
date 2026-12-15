@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-K650CFV8ZV"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-K650CFV8ZV");
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Estimate your monthly Long Term Disability and Additional Life premiums with the New Mexico Public Schools Insurance Authority"
+    />
+    <title>
+      LTD &amp; Additional Life Premium Calculator | New Mexico Public Schools
+      Insurance Authority
+    </title>
+    <link rel="icon" href="images/favicon-1.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="css/webflow_navbar/css/webflow-navbar.css?v=2"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link rel="stylesheet" href="css/footer.css?v=1" />
+    <link rel="stylesheet" href="css/main.css?v=2.2" />
+    <link rel="stylesheet" href="css/queries.css?v=2" />
+    <link rel="stylesheet" href="css/form.css?v=2.1" />
+
+    <script
+      src="./scripts/components/navbar/webflow-navbar-component.js?v=2.3"
+      defer
+    ></script>
+    <script
+      src="./scripts/components/footer/footer-sitemap.js?v=1.2"
+      defer
+    ></script>
+    <script src="./scripts/premium-calculator.js?v=2" defer></script>
+
+    <style>
+      main.calc-page {
+        background: transparent;
+        max-width: 1096px;
+        margin: 3rem auto;
+        padding: 0 1rem;
+      }
+
+      /* Cards reuse .new-form-container so fields match the other site forms */
+      body .new-form-container.calc-card {
+        background: #e9eef0 !important;
+        border: 0;
+        border-radius: 24px;
+        min-height: 0;
+        margin: 0 auto 3rem;
+        padding: 3rem 2.75rem;
+      }
+
+      .calc-hero-title {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 2rem;
+      }
+
+      .calc-hero-title img {
+        width: 180px;
+        height: auto;
+        flex-shrink: 0;
+      }
+
+      .calc-hero-title h1 {
+        margin: 0;
+        font-size: clamp(1.75rem, 4vw, 3rem);
+        font-weight: 800;
+        line-height: 1.05;
+        color: #2c3e50;
+      }
+
+      body .new-form-container.calc-card .calc-hero-text {
+        color: #4f5757;
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+      }
+
+      .calc-card .form-section-heading {
+        font-size: 1.5rem;
+        border-bottom: 3px solid #667eea;
+        padding-bottom: 1rem;
+      }
+
+      .calc-card .form-section-number {
+        width: 48px;
+        height: 48px;
+        font-size: 1.25rem;
+      }
+
+      .calc-card fieldset {
+        margin: 0;
+        padding: 0;
+        border: 0;
+        min-width: 0;
+      }
+
+      .calc-card legend.form-label,
+      .calc-card .field-title {
+        font-size: 1.05rem;
+        font-weight: 600;
+        color: #2c3e50;
+        margin-bottom: 0.25rem;
+      }
+
+      .calc-card legend.form-label {
+        float: none;
+        width: auto;
+      }
+
+      body .calc-card .form-label::after {
+        color: #b02a37;
+      }
+
+      body .new-form-container.calc-card .form-control,
+      body .new-form-container.calc-card .form-select {
+        min-height: 54px;
+        background-color: #fff;
+      }
+
+      body .new-form-container.calc-card .form-control[readonly],
+      body .new-form-container.calc-card .form-control:disabled {
+        background-color: #f6f6f6;
+        color: #444;
+      }
+
+      .calc-card .form-control::placeholder {
+        color: #5f6368;
+      }
+
+      .label-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .help-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 28px;
+        height: 28px;
+        padding: 0;
+        border: 0;
+        border-radius: 50%;
+        background: transparent;
+        color: #4a5560;
+        font-size: 1.25rem;
+      }
+
+      .calc-card .field-help {
+        font-size: 0.9rem;
+        color: #495057;
+      }
+
+      .choice-group {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1rem;
+      }
+
+      .choice {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        min-height: 54px;
+        padding: 0.75rem;
+        border: 1px solid #546bce;
+        border-radius: 4px;
+        cursor: pointer;
+        margin: 0;
+      }
+
+      .choice:has(input:checked) {
+        background: #fff;
+        box-shadow: inset 0 0 0 1px #546bce;
+      }
+
+      .choice:focus-within {
+        outline: 2px solid #204f9a;
+        outline-offset: 2px;
+      }
+
+      body .new-form-container.calc-card .choice .form-check-input {
+        margin: 0;
+        flex-shrink: 0;
+        border-color: #6c757d;
+      }
+
+      body .new-form-container.calc-card .choice input[type="radio"] {
+        border-radius: 50%;
+      }
+
+      body .new-form-container.calc-card .choice .form-check-input:checked {
+        background-color: #546bce;
+        border-color: #546bce;
+      }
+
+      body .new-form-container.calc-card .section-note {
+        font-style: italic;
+        font-weight: 600;
+        margin-bottom: 0.75rem;
+      }
+
+      .premium-table-wrap {
+        overflow-x: auto;
+        background: #fff;
+        border-radius: 4px;
+      }
+
+      .premium-table {
+        width: 100%;
+        min-width: 620px;
+        border-collapse: collapse;
+        font-size: 0.9rem;
+        color: #2c3e50;
+      }
+
+      .premium-table caption {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+
+      .premium-table thead tr {
+        background: linear-gradient(90deg, #546bce 0%, #764ba2 100%);
+        color: #fff;
+      }
+
+      .premium-table th,
+      .premium-table td {
+        padding: 0.4rem 0.75rem;
+        border: 1px solid #e1e7eb;
+        text-align: center;
+      }
+
+      .premium-table th:first-child {
+        text-align: left;
+        padding-left: 1.25rem;
+      }
+
+      .premium-table tbody th {
+        font-weight: 500;
+      }
+
+      .premium-table .amount {
+        font-weight: 700;
+      }
+
+      .premium-table tfoot {
+        background: #dfe7ec;
+      }
+
+      .premium-table tfoot th {
+        text-transform: uppercase;
+        font-weight: 600;
+      }
+
+      .premium-table tfoot .amount {
+        font-size: 1.2rem;
+      }
+
+      @media (max-width: 768px) {
+        body .new-form-container.calc-card {
+          padding: 1.75rem 1.25rem;
+          margin-bottom: 1.5rem;
+        }
+
+        .calc-hero-title {
+          flex-direction: column;
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="modern-body">
+    <webflow-navbar-component></webflow-navbar-component>
+
+    <nav class="modern-breadcrumb" aria-label="Breadcrumb">
+      <ol class="ms-4 breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item">
+          <a href="employee-enrollment.html">Employee resources</a>
+        </li>
+        <li class="breadcrumb-item active" aria-current="page">
+          Premium calculator
+        </li>
+      </ol>
+    </nav>
+
+    <main id="main-content" class="calc-page" tabindex="-1">
+      <div class="new-form-container calc-card">
+        <div class="calc-hero-title">
+          <img
+            src="images/NMPSIA-Logo-transparent-2023.png"
+            alt="New Mexico Public Schools Insurance Authority"
+          />
+          <h1>
+            Long Term Disability &amp; Additional Life Monthly Premium
+            Calculator
+          </h1>
+        </div>
+        <p class="calc-hero-text">
+          Follow the steps below to calculate your LTD and ALF premiums.
+        </p>
+        <p class="calc-hero-text">
+          Note: this calculator provides estimates based on your inputs and plan
+          information. Actual premiums may vary.
+        </p>
+        <p class="calc-hero-text mb-0">
+          Fields marked with an asterisk (*) are required.
+        </p>
+        <noscript
+          ><p class="alert alert-warning mt-3">
+            This calculator requires JavaScript.
+          </p></noscript
+        >
+        <div id="mockBanner" class="alert alert-warning mt-3 mb-0" hidden>
+          Test mode: districts and premiums are made-up sample data.
+        </div>
+      </div>
+
+      <form id="premiumCalcForm" novalidate>
+        <!-- 1. Personal information -->
+        <section
+          class="new-form-container calc-card"
+          aria-labelledby="personalHeading"
+        >
+          <h2 class="form-section-heading" id="personalHeading">
+            <span class="form-section-number" aria-hidden="true">1</span>
+            Personal Information
+          </h2>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="label-row">
+                <label for="dist_id" class="form-label">District</label>
+                <button
+                  type="button"
+                  class="help-toggle"
+                  aria-expanded="false"
+                  aria-controls="districtHelp"
+                  aria-label="Help with District"
+                >
+                  <i class="bx bx-help-circle" aria-hidden="true"></i>
+                </button>
+              </div>
+              <select
+                id="dist_id"
+                name="dist_id"
+                class="form-select"
+                required
+                disabled
+                aria-describedby="districtError"
+              >
+                <option value="">Loading participating entities...</option>
+              </select>
+              <div id="districtHelp" class="field-help mt-1" hidden>
+                Choose the school district, charter school, or entity you work
+                for.
+              </div>
+              <div id="districtError" class="invalid-feedback">
+                Select your district.
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="label-row">
+                <label for="effective" class="form-label">Effective date</label>
+              </div>
+              <input
+                type="text"
+                id="effective"
+                name="effective"
+                class="form-control"
+                required
+                inputmode="numeric"
+                maxlength="7"
+                placeholder="mm/yyyy"
+                autocomplete="off"
+                aria-describedby="effectiveHint effectiveError"
+              />
+              <div id="effectiveHint" class="visually-hidden">
+                Format: two digit month, slash, four digit year
+              </div>
+              <div id="effectiveError" class="invalid-feedback">
+                Enter the effective date as mm/yyyy.
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="label-row">
+                <label for="dob" class="form-label"
+                  >Employee date of birth</label
+                >
+              </div>
+              <input
+                type="date"
+                id="dob"
+                name="dob"
+                class="form-control"
+                required
+                min="1900-01-01"
+                aria-describedby="dobError"
+              />
+              <div id="dobError" class="invalid-feedback">
+                Enter a valid date of birth.
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="label-row">
+                <label for="salary" class="form-label">Salary (annual)</label>
+                <button
+                  type="button"
+                  class="help-toggle"
+                  aria-expanded="false"
+                  aria-controls="salaryHelp"
+                  aria-label="Help with Salary"
+                >
+                  <i class="bx bx-help-circle" aria-hidden="true"></i>
+                </button>
+              </div>
+              <input
+                type="text"
+                id="salary"
+                name="salary"
+                class="form-control"
+                required
+                inputmode="decimal"
+                placeholder="75000"
+                autocomplete="off"
+                aria-describedby="salaryError"
+              />
+              <div id="salaryHelp" class="field-help mt-1" hidden>
+                Enter your yearly salary before taxes.
+              </div>
+              <div id="salaryError" class="invalid-feedback">
+                Enter your annual salary as a number greater than zero.
+              </div>
+            </div>
+            <div class="col-md-6" id="blfRow" hidden>
+              <label for="blf_face" class="form-label"
+                >Basic Life face amount</label
+              >
+              <select id="blf_face" name="blf_face" class="form-select">
+                <option value="50000">50K</option>
+                <option value="25000">25K</option>
+                <option value="10000">10K</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. LTD -->
+        <section
+          class="new-form-container calc-card"
+          aria-labelledby="ltdHeading"
+        >
+          <h2 class="form-section-heading" id="ltdHeading">
+            <span class="form-section-number" aria-hidden="true">2</span>
+            Long Term Disability (LTD)
+          </h2>
+          <p class="section-note">
+            School districts and charter schools pay 80% of the LTD premium.
+            Other educational entities pay 60% to 80%, depending on base annual
+            salary.
+          </p>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <fieldset>
+                <legend class="form-label">
+                  Coverage election<span class="visually-hidden">
+                    for Long Term Disability</span
+                  >
+                </legend>
+                <div class="choice-group">
+                  <label class="choice"
+                    ><input
+                      class="form-check-input"
+                      type="radio"
+                      id="ltd_0"
+                      name="ltd"
+                      value="0"
+                      required
+                    />
+                    No coverage</label
+                  >
+                  <label class="choice"
+                    ><input
+                      class="form-check-input"
+                      type="radio"
+                      id="ltd_1"
+                      name="ltd"
+                      value="1"
+                    />
+                    Add coverage</label
+                  >
+                </div>
+              </fieldset>
+            </div>
+            <div class="col-md-6">
+              <div class="label-row">
+                <label for="waitingPeriod" class="form-label optional"
+                  >Waiting period</label
+                >
+                <span class="field-help" id="waitingHint"
+                  >(Based on your District/Entity election)</span
+                >
+              </div>
+              <input
+                type="text"
+                id="waitingPeriod"
+                class="form-control"
+                readonly
+                value="Select a district"
+                aria-describedby="waitingHint"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. ALF -->
+        <section
+          class="new-form-container calc-card"
+          aria-labelledby="alfHeading"
+        >
+          <h2 class="form-section-heading" id="alfHeading">
+            <span class="form-section-number" aria-hidden="true">3</span>
+            Additional (Voluntary) Life Insurance (ALF)
+          </h2>
+          <p class="section-note">
+            Coverage is 100% employee paid. ALF premium is calculated by age and
+            salary.
+          </p>
+          <fieldset class="mb-4">
+            <legend class="form-label">
+              Coverage election<span class="visually-hidden">
+                for Additional Life</span
+              >
+            </legend>
+            <div class="choice-group">
+              <label class="choice"
+                ><input
+                  class="form-check-input"
+                  type="radio"
+                  name="vlf"
+                  value="0"
+                  required
+                />
+                No coverage</label
+              >
+              <label class="choice"
+                ><input
+                  class="form-check-input"
+                  type="radio"
+                  name="vlf"
+                  value="1"
+                />
+                1x Salary</label
+              >
+              <label class="choice"
+                ><input
+                  class="form-check-input"
+                  type="radio"
+                  name="vlf"
+                  value="2"
+                />
+                2x Salary</label
+              >
+              <label class="choice"
+                ><input
+                  class="form-check-input"
+                  type="radio"
+                  name="vlf"
+                  value="3"
+                />
+                3x Salary</label
+              >
+            </div>
+          </fieldset>
+
+          <p class="section-note mb-1">
+            Spouse premium is calculated by age; dependent life is a set
+            premium.
+          </p>
+          <p class="field-help" id="riderHint">
+            Choose 1x, 2x, or 3x Salary above to add spouse or dependent life.
+          </p>
+          <div class="row g-3">
+            <div class="col-lg-4">
+              <div class="field-title" aria-hidden="true">
+                Spouse Life Insurance
+              </div>
+              <label class="choice"
+                ><input
+                  class="form-check-input"
+                  type="checkbox"
+                  id="splf"
+                  name="splf"
+                  value="true"
+                  aria-controls="spdob"
+                  aria-describedby="riderHint"
+                  disabled
+                />
+                Add spouse life coverage</label
+              >
+            </div>
+            <div class="col-lg-4">
+              <label for="spdob" class="form-label optional" id="spdobLabel"
+                >Spouse date of birth</label
+              >
+              <input
+                type="date"
+                id="spdob"
+                name="spdob"
+                class="form-control"
+                disabled
+                min="1900-01-01"
+                aria-describedby="spdobHint spdobError"
+              />
+              <div id="spdobHint" class="field-help mt-1">
+                Required if you add spouse life coverage.
+              </div>
+              <div id="spdobError" class="invalid-feedback">
+                Enter a valid date of birth for your spouse.
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="field-title" aria-hidden="true">
+                Dependent Life Insurance
+              </div>
+              <label class="choice"
+                ><input
+                  class="form-check-input"
+                  type="checkbox"
+                  id="dplf"
+                  name="dplf"
+                  value="true"
+                  aria-describedby="riderHint"
+                  disabled
+                />
+                Add dependent life coverage</label
+              >
+            </div>
+          </div>
+        </section>
+      </form>
+
+      <!-- 4. Summary -->
+      <section
+        class="new-form-container calc-card"
+        aria-labelledby="summaryHeading"
+      >
+        <h2 class="form-section-heading" id="summaryHeading">
+          <span class="form-section-number" aria-hidden="true">4</span>
+          Total Monthly Premium Summary
+        </h2>
+        <p class="section-note">
+          This shows the total 100% premium and how it is split between employer
+          and employee.
+        </p>
+        <p id="calcStatus" role="status">
+          Complete the required fields above to see your estimate.
+        </p>
+        <div
+          class="premium-table-wrap"
+          role="region"
+          aria-labelledby="summaryHeading"
+          tabindex="0"
+        >
+          <table class="premium-table">
+            <caption>
+              Estimated monthly premiums
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Coverage</th>
+                <th scope="col">100% Total Premium</th>
+                <th scope="col">Employer Pays</th>
+                <th scope="col">Employee Pays</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-line="ltd">
+                <th scope="row">Long Term Disability (LTD)</th>
+                <td data-col="total">&mdash;</td>
+                <td data-col="employer">&mdash;</td>
+                <td data-col="employee">&mdash;</td>
+              </tr>
+              <tr data-line="alf">
+                <th scope="row">Additional (Voluntary) Life (ALF)</th>
+                <td data-col="total">&mdash;</td>
+                <td data-col="employer">&mdash;</td>
+                <td data-col="employee">&mdash;</td>
+              </tr>
+              <tr data-line="spouse">
+                <th scope="row">Spouse Life</th>
+                <td data-col="total">&mdash;</td>
+                <td data-col="employer">&mdash;</td>
+                <td data-col="employee">&mdash;</td>
+              </tr>
+              <tr data-line="dependent">
+                <th scope="row">Dependent Life</th>
+                <td data-col="total">&mdash;</td>
+                <td data-col="employer">&mdash;</td>
+                <td data-col="employee">&mdash;</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr data-line="grand">
+                <th scope="row">Grand total monthly premium</th>
+                <td data-col="total">&mdash;</td>
+                <td data-col="employer">&mdash;</td>
+                <td data-col="employee">&mdash;</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+        <p class="mt-3 mb-2">
+          Current month's payroll deductions go toward premium payments for the
+          following month's coverage.
+        </p>
+        <p class="mb-0">
+          <strong
+            >Estimated costs are based on the contribution schedule elected by
+            your employer. Please confirm the exact employee portion of your
+            monthly premium with your employer.</strong
+          >
+        </p>
+      </section>
+    </main>
+
+    <footer-sitemap></footer-sitemap>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
