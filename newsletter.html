@@ -2,11 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>NMPSIA Fall 2026 Newsletter</title>
+    <title>NMPSIA Winter 2026 Newsletter</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="NMPSIA Seasonal Newsletter with benefits information, wellness resources, and risk management tips."
+      content="NMPSIA Winter 2026 Newsletter with benefits tips, wellness ideas, a turmeric latte recipe, and winter weather preparedness for schools."
     />
 
     <!-- Same hero background as rest of site (image + gradient) -->
@@ -42,14 +42,7 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
 
-    <!-- redirect to /PDFs/Newsletters/WINTER_2026_Newsletter.pdf -->
-    <meta
-      http-equiv="refresh"
-      content="0; url=/PDFs/Newsletters/WINTER_2026_Newsletter.pdf"
-    />
-    <link rel="canonical" href="/PDFs/Newsletters/WINTER_2026_Newsletter.pdf" />
-
-    <!-- NEWSLETTER CRAZY FONT(S) -->
+    <!-- NEWSLETTER FONT(S) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -59,6 +52,15 @@
 
     <style>
       /* Newsletter-specific overrides; body background comes from main.css via .modern-body */
+      :root {
+        --winter-navy: #0a3258;
+        --winter-periwinkle: #a9a6e0;
+        --winter-lavender: #e9e8f7;
+        --winter-ice: #eef4fb;
+        --winter-slate: #3d4446;
+        --winter-teal: #136474;
+      }
+
       body {
         font-family:
           system-ui,
@@ -75,24 +77,12 @@
         margin-bottom: 2rem;
       }
 
-      .uppercase {
-        text-transform: uppercase;
-      }
-
       .montserrat-heading {
         font-family: "Montserrat", sans-serif;
         font-optical-sizing: auto;
         font-weight: 900;
         font-style: normal;
-        color: #0a3258;
-      }
-
-      .montserrat {
-        font-family: "Montserrat", sans-serif;
-        font-optical-sizing: auto;
-        font-weight: 400;
-        font-style: normal;
-        color: #041524;
+        color: var(--winter-navy);
       }
 
       .muted {
@@ -103,9 +93,9 @@
         font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
         text-transform: uppercase;
         text-align: center;
-        font-size: 9rem;
+        font-size: clamp(4rem, 16vw, 9rem);
         font-weight: 600;
-        color: #3d4446;
+        color: var(--winter-slate);
         margin-bottom: 1rem;
         letter-spacing: 0.055rem;
         line-height: 1;
@@ -117,101 +107,6 @@
         margin: 0 auto;
         padding: 1.5rem 1rem 3rem;
         background-color: #fff;
-      }
-
-      .cover-photo {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-        border-radius: 0.5rem;
-      }
-
-      .cover-photo-text-box {
-        background-color: #aab6d6;
-        padding: 1rem;
-        border-radius: 0.5rem;
-      }
-
-      #mybenefits-login-link {
-        width: 100%;
-        background-image:
-          linear-gradient(
-            to bottom,
-            rgba(209, 232, 240, 0.715),
-            rgba(174, 193, 202, 0.649)
-          ),
-          url("./images/newsletters/igor-lolatto-TdwYsTmA2Bc-unsplash.jpg");
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
-        height: auto;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-around;
-        align-items: center;
-        gap: 2.4rem;
-        padding: 2.4rem;
-      }
-
-      #mybenefits-login-link h5 {
-        font-size: 2rem;
-      }
-
-      #mybenefits-login-link h5 a:link,
-      #mybenefits-login-link h5 a:visited {
-        color: #0a3258;
-      }
-
-      .blurb {
-        margin-top: 1.5rem;
-        margin-bottom: 1.5rem;
-      }
-
-      .blurb.custom-border {
-        border: 4px solid #d4bea5;
-      }
-
-      .bold {
-        font-weight: 600;
-      }
-
-      .column h4 {
-        margin-top: 0;
-        margin-bottom: 0.5rem;
-        font-size: 1.1rem;
-      }
-
-      .benefits-corner-image {
-        width: 50%;
-        border-radius: 0.5rem;
-        border: 1px solid #ccc;
-        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-      }
-      .text-column {
-        width: 50%;
-      }
-
-      .heading-flex {
-        display: flex;
-        gap: 0.5rem;
-        align-items: flex-start;
-      }
-
-      .heading-flex h4 {
-        margin-top: 0;
-        margin-bottom: 0;
-      }
-
-      .heading-flex img {
-        width: 24px;
-        height: 24px;
-      }
-
-      .testimonial,
-      .testimonial .small-text {
-        background-color: #4a72be;
-        color: #fff;
       }
 
       @media (min-width: 768px) {
@@ -244,10 +139,6 @@
         font-size: 1.2rem;
       }
 
-      .bonus-box h4.montserrat {
-        margin-top: 0;
-      }
-
       p {
         margin: 0.4rem 0;
       }
@@ -261,12 +152,36 @@
         text-decoration: underline;
       }
 
+      ul,
+      ol {
+        padding-left: 1.25rem;
+      }
+
+      ul li + li,
+      ol li + li {
+        margin-top: 0.15rem;
+      }
+
+      .bold {
+        font-weight: 600;
+      }
+
+      .italic {
+        font-style: italic;
+      }
+
       .text-center {
         text-align: center;
       }
 
+      .small-text {
+        font-size: 0.88rem;
+        color: #5c6b74;
+      }
+
+      /* ---------- Header / cover ---------- */
       .newsletter-header {
-        border-bottom: 4px solid #ead0cb;
+        border-bottom: 4px solid var(--winter-periwinkle);
         padding-bottom: 1.5rem;
         margin-bottom: 1.5rem;
       }
@@ -288,27 +203,10 @@
         margin: 0.5rem 0;
       }
 
-      .heading-with-icon {
-        display: flex;
-        gap: 0.5rem;
-        align-items: center;
-      }
-
-      .heading-with-icon i {
-        font-size: 2rem;
-        color: #8b5e3c;
-      }
-
-      .heading-with-icon h4 {
-        font-size: 1.2rem;
-        font-weight: 600;
-        color: #222f39;
-      }
-
       .download-link {
         display: inline-block;
         padding: 0.6rem 1rem;
-        background-color: #8b5e3c;
+        background-color: var(--winter-navy);
         color: #fff;
         border-radius: 999px;
         font-weight: 600;
@@ -319,203 +217,94 @@
 
       .download-link:hover,
       .download-link:focus-visible {
-        background-color: #7a5234;
-        text-decoration: none;
-      }
-
-      .external-promo-link {
-        display: inline-block;
-        padding: 0.6rem 1rem;
-        background-color: #006a9c;
+        background-color: #072440;
         color: #fff;
-        border-radius: 999px;
-        font-weight: 600;
-        text-decoration: none;
-        font-size: 0.95rem;
-        margin-top: 0.75rem;
-      }
-
-      .external-promo-link:hover,
-      .external-promo-link:focus-visible {
-        background-color: #005a8c;
         text-decoration: none;
       }
 
+      .cover-photo {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        border-radius: 0.5rem;
+      }
+
+      .cover-photo-text-box {
+        background-color: #e4e4e4;
+        padding: 1rem;
+        border-radius: 0.5rem;
+      }
+
+      .new-year-banner {
+        background: linear-gradient(135deg, #4c4a6b 0%, #8d8aa8 100%);
+        border-radius: 0.5rem;
+        padding: 1.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+
+      .new-year-banner p {
+        background-color: rgba(255, 255, 255, 0.85);
+        color: #1f2a5c;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 1.6rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        line-height: 1.2;
+        padding: 1rem;
+        margin: 0;
+      }
+
+      /* ---------- Layout helpers ---------- */
       .newsletter-section {
         margin-top: 1.2rem;
       }
 
-      .newsletter-section:first-of-type {
-        margin-top: 1.5rem;
-      }
-
-      .newsletter-intro-list ul {
-        padding-left: 1.25rem;
-      }
-
-      .newsletter-intro-list li + li {
-        margin-top: 0.2rem;
-      }
-
-      .callout,
-      .reminder,
-      .highlight-box {
-        border-radius: 0.5rem;
-        padding: 1rem 1.25rem;
-        margin-top: 1rem;
-        font-size: 0.95rem;
-      }
-
-      .highlight-box {
-        background: linear-gradient(135deg, #fcc9c1 0%, #ffece9 100%);
-        color: #1a1a1a;
-        padding: 2rem;
-        border-radius: 15px;
-        margin: 2rem 0;
-        box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
-      }
-
-      .callout {
-        background-image: linear-gradient(135deg, #db9249 0%, #ffb486 100%);
-        border-left: 4px solid #723c16;
-
-        padding: 1rem 1.25rem;
-        border-radius: 0.5rem;
-        margin-top: 1rem;
-        font-size: 0.95rem;
-        box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
-      }
-
-      .reminder {
-        background-color: #fff8d9;
-        border-left: 4px solid #f0b429;
-      }
-
-      .bonus-box {
-        background-color: #c8cdda;
-        border-left: 4px solid #0b3ea5;
-        padding: 1rem 1.25rem;
-        border-radius: 0.5rem;
-      }
-
-      .bonus-text {
-        font-style: italic;
-        margin-top: 1rem;
-      }
-
-      .bonus-text strong {
-        color: #8b5e3c;
-      }
-
-      .burnt-sienna-text {
-        color: #8b5e3c;
-      }
-
-      #debunk-heading {
-        margin-top: 0.5rem;
-      }
-
-      /* Spring green gradient accent panels used throughout newsletter */
-      .seasonal-color-panel {
-        background: linear-gradient(135deg, #ffeeb4 0%, #fdfcf9 100%);
-        border-radius: 0.75rem;
-        padding: 1.25rem 1.5rem;
-        margin-top: 1.25rem;
-        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-      }
-      .seasonal-color-panel h2,
-      .seasonal-color-panel h3,
-      .seasonal-color-panel p,
-      .seasonal-color-panel li,
-      .seasonal-color-panel .small-text {
-        color: #1a1a1a;
-      }
-
-      /* Table contrast: dark text on light backgrounds for WCAG AA */
-      .highlight-box table {
-        background-color: #fff;
-      }
-      .highlight-box table caption {
-        color: #1a1a1a;
-      }
-      .highlight-box table th,
-      .highlight-box table td {
-        color: #1a1a1a;
-        border-color: #c5cdd4;
-      }
-      .highlight-box table thead th {
-        background-color: #e8edf1;
-        color: #1a1a1a;
-      }
-      .highlight-box table tbody th {
-        background-color: #f5f7fa;
-        color: #1a1a1a;
-      }
-      .highlight-box table tbody td {
-        background-color: #fff;
-        color: #1a1a1a;
-      }
-      .highlight-box table caption {
-        color: #1a1a1a;
-      }
-
-      .highlight-box p {
-        color: #1a1a1a;
-      }
-
-      .callout h2,
-      .callout h3,
-      .highlight-box h2,
-      .highlight-box h3 {
-        margin-top: 0;
-      }
-
-      .two-column,
-      .three-column {
+      .two-column {
         display: grid;
         gap: 1.25rem;
         margin-top: 1rem;
-      }
-
-      .two-column {
         grid-template-columns: minmax(0, 1fr);
       }
 
-      .three-column {
-        grid-template-columns: minmax(0, 1fr);
-      }
-
-      @media (min-width: 900px) {
+      @media (min-width: 768px) {
         .two-column {
           grid-template-columns: repeat(2, minmax(0, 1fr));
         }
-        .three-column {
-          grid-template-columns: repeat(3, minmax(0, 1fr));
+        .two-column.wide-left {
+          grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
         }
       }
 
-      ul,
-      ol {
-        padding-left: 1.25rem;
-      }
-
-      ul li + li,
-      ol li + li {
-        margin-top: 0.15rem;
-      }
-
-      .subheading {
-        font-weight: 700;
-        margin-top: 2rem;
-        color: #222f39;
-        font-size: 1.05rem;
-        font-style: italic;
-      }
-
-      .small-text {
-        font-size: 0.88rem;
+      .section-label {
+        text-transform: uppercase;
+        font-size: clamp(2.5rem, 10vw, 4rem);
+        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+        color: var(--winter-slate);
+        margin: 0 auto;
         line-height: 1;
-        color: #5c6b74;
+      }
+
+      .winter-box {
+        border: 4px solid var(--winter-periwinkle);
+        border-radius: 0.25rem;
+        padding: 1rem 1.25rem;
+        margin-top: 1.25rem;
+      }
+
+      .winter-box > :first-child {
+        margin-top: 0;
+      }
+
+      .winter-box.ice {
+        background-color: var(--winter-ice);
+      }
+
+      .winter-box.lavender {
+        background-color: var(--winter-lavender);
       }
 
       .page-number {
@@ -527,115 +316,93 @@
         padding-top: 0.5rem;
       }
 
-      #mental-health-intro-heading + .burnt-sienna-text {
-        font-style: italic;
+      /* ---------- Benefits 101: Ask this, not that ---------- */
+      .question-swap {
+        list-style: none;
+        padding-left: 0;
+        margin: 0;
+      }
+
+      .question-swap > li + li {
+        margin-top: 1.25rem;
+      }
+
+      .question-swap p {
+        display: flex;
+        gap: 0.5rem;
+        align-items: baseline;
+        margin: 0.2rem 0;
+      }
+
+      .question-swap .instead i {
+        color: #b3261e;
+      }
+
+      .question-swap .try i {
+        color: #2e7d32;
+      }
+
+      .question-swap .instead {
+        color: #5c6b74;
+      }
+
+      .question-swap .instead q {
+        text-decoration: line-through;
+      }
+
+      .question-swap .try {
         font-weight: 700;
       }
 
-      .text-strikethrough {
-        text-decoration: line-through;
-        color: #5c6b74;
-      }
-
-      .good-text {
-        font-weight: 600;
-        color: green;
-      }
-
-      .try-this-box span {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.25rem;
-        margin-bottom: 0.5rem;
-      }
-
-      .try-this-box .text-strikethrough {
-        margin-bottom: 0rem;
-      }
-
-      .step-card {
-        background-color: #f5f7fa;
-        padding: 0.5rem;
-        border-radius: 0.5rem;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-      }
-
-      .step-card h4 {
-        font-size: 2rem;
-        text-transform: uppercase;
-        font-weight: 600;
-        margin-bottom: 0.25rem;
-        color: #4b7ea5;
-        margin-top: 0.25rem;
-      }
-
-      table {
-        width: 100%;
-        border-collapse: collapse;
-        font-size: 0.9rem;
-        margin: 0.75rem 0 0.5rem;
-      }
-
-      /* Horizontal scroll helper for wide tables on small screens */
-      .table-scroll {
-        width: 100%;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-      }
-      .table-scroll table {
-        min-width: 480px;
-      }
-
-      th,
-      td {
-        border: 1px solid #dde2e7;
-        padding: 0.4rem 0.5rem;
-        vertical-align: top;
-      }
-
-      th {
-        background-color: #f5f7fa;
-        font-weight: 600;
-      }
-
-      caption {
-        text-align: left;
-        font-weight: 600;
-        margin-bottom: 0.25rem;
-        font-size: 0.95rem;
-      }
-
-      .italic {
+      .question-swap .why {
         font-style: italic;
+        margin-left: 1.5rem;
       }
 
-      .underlined {
+      .reconsideration-banner {
+        background-color: #77757f;
+        color: #fff;
+        text-align: center;
+        font-style: italic;
+        padding: 0.75rem 1rem;
+        margin-top: 1.25rem;
+        border-radius: 0.25rem;
+      }
+
+      .reconsideration-banner a {
+        color: #fff;
         text-decoration: underline;
       }
 
-      .section-label {
-        text-transform: uppercase;
-        letter-spacing: 0.1em;
-        font-size: 0.8rem;
-        color: #5c6b74;
-        margin-bottom: 0.25rem;
+      .program-guide-box {
+        background-color: #c7cfe3;
+        border-radius: 1rem;
+        padding: 1rem 1.25rem;
       }
 
-      .section-label.large {
-        font-size: 4rem;
-        font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
-        letter-spacing: 0;
-        margin: 0 auto;
-        line-height: 1;
+      .check-list {
+        list-style: none;
+        padding-left: 0;
+      }
+
+      .check-list li {
+        display: flex;
+        gap: 0.5rem;
+        align-items: baseline;
+      }
+
+      .check-list i {
+        color: #2a4a8f;
+      }
+
+      /* ---------- Wellness ---------- */
+      .warming-box {
+        background: linear-gradient(135deg, #fdf0ee 0%, #f6f9f2 100%);
       }
 
       .recipe-image {
-        margin-top: 1rem;
-        border-radius: 0.75rem;
+        margin: 0;
+        border-radius: 0.5rem;
         overflow: hidden;
       }
 
@@ -643,120 +410,37 @@
         display: block;
         width: 100%;
         height: auto;
-        border-radius: inherit;
       }
 
-      .recipe-directions {
+      /* ---------- Risk ---------- */
+      .risk-box h3,
+      .risk-box h4 {
+        color: var(--winter-teal);
+      }
+
+      .remember-list {
         list-style: none;
         padding-left: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
       }
 
-      .fire-zones-list h4,
-      .fire-zones-list p,
-      .fire-zones-list ul li {
-        color: #fff;
-      }
-
-      .fire-zones-list span {
-        background-color: #8b5e3c;
-        color: #fff;
-        padding: 1rem;
-        border-radius: 0.5rem;
-      }
-
-      .fire-zones-list ul li {
-        font-size: 0.9rem;
-      }
-
-      .visually-hidden {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        padding: 0;
-        margin: -1px;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-        white-space: nowrap;
-        border: 0;
-      }
-
-      .tips {
-        display: grid;
-        gap: 1rem;
-      }
-
-      .tip-card {
-        border-radius: 1.2rem;
-        padding: 1.2rem;
-      }
-
-      .tip-card h3 {
+      .remember-list li {
+        background-color: #d6ebee;
+        color: var(--winter-teal);
+        font-weight: 700;
+        padding: 0.35rem 0.85rem;
+        border-radius: 0.4rem;
         margin-top: 0;
       }
 
-      .dreamsicle {
-        background-color: #ffb486;
-      }
-      .daisy {
-        background-color: #ffedbd;
-      }
-      .earth {
-        background-color: #bda494;
-      }
-      .sage {
-        background-color: #d0d7b5;
-      }
-      .apple {
-        background-color: #f7d3c7;
+      .remember-list li + li {
+        margin-top: 0;
       }
 
-      .fall-background-image {
-        background-image:
-          linear-gradient(#fef6f6db, #fff9f5d9),
-          url("./images/newsletters/fall-leaves-custom.png");
-        background-size: cover;
-        background-repeat: no-repeat;
-        background-position: center;
-
-        padding: 2.5rem;
-        border-radius: 1.2rem;
-      }
-
-      .news-grid-layout {
-        display: grid;
-        grid-template-columns: 1fr 1fr; /* two columns */
-        grid-template-rows: 1fr 1fr; /* two rows */
-        gap: 1rem;
-      }
-
-      .a.blurb {
-        grid-row: span 2; /* occupy both rows */
-        /* background-color: chartreuse; */
-      }
-
-      .blurb.image-background {
-        background-image:
-          linear-gradient(#fef6f6db, #fff9f5d9),
-          url("./images/newsletters/wonderlane-zXxPr5eeGVk-unsplash.jpg");
-        background-repeat: no-repeat;
-        background-size: cover;
-      }
-
-      @media (min-width: 900px) {
-        .recipe-layout {
-          display: flex;
-          flex-wrap: nowrap;
-          gap: 1.25rem;
-        }
-
-        .recipe-layout > * {
-          flex: 1 1 0;
-          min-width: 0;
-        }
-
-        .recipe-layout .recipe-image {
-          margin-top: 0;
-        }
+      .training-list {
+        font-size: 0.88rem;
       }
     </style>
   </head>
@@ -764,7 +448,7 @@
     <main class="newsletter-page" aria-labelledby="newsletter-title">
       <!------------ COVER PAGE -------------->
       <header class="newsletter-header">
-        <p class="newsletter-kicker">Newsletter &middot; Fall 2026</p>
+        <p class="newsletter-kicker">Newsletter &middot; Winter 2026</p>
         <h1 id="newsletter-title">Newsletter</h1>
 
         <div class="newsletter-meta">
@@ -774,136 +458,93 @@
 
         <a
           class="download-link"
-          href="/PDFs/Newsletters/Fall_2026_Seasonal_Newsletter.pdf"
+          href="/PDFs/Newsletters/WINTER_2026_Newsletter.pdf"
+          target="_blank"
         >
-          Download the Fall 2026 newsletter (PDF)
+          <i class="bx bxs-file-pdf" aria-hidden="true"></i>
+          Download the Winter 2026 newsletter (PDF)
         </a>
 
         <p class="italic muted my-4 ms-2" style="margin-top: 0.75rem">
-          <i class="fa-solid fa-info-circle"></i>
+          <i class="fa-solid fa-info-circle" aria-hidden="true"></i>
           This accessible HTML version presents the same information as the
           printed newsletter in a screen reader and mobile‑friendly format.
         </p>
 
-        <div class="two-column">
-          <div class="cover-photo-text-box">
-            <p>
-              Thank you to everyone who entered the Surprise Spring Raffle!
-              <br />
-              The 2nd place photo is featured here on the cover!
-            </p>
-            <p>Enjoy this piece of New Mexico from a fellow NMPSIA member.</p>
-            <small class="bold"
-              >Photo was captured in the Sierra Blanca Mountains, Ruidoso, NM.
-              <br />Photo credit: K. Chamberlin</small
-            >
-          </div>
+        <div class="two-column wide-left">
           <img
-            src="./images/newsletters/winningphoto.jpeg"
-            alt="Scenic view of the Sierra Blanca Mountains, Ruidoso, NM"
+            src="./images/newsletters/winter-2026-cover-photo.jpeg"
+            alt="Sunbeams breaking through storm clouds over the high desert, with Cabezon Peak on the horizon, seen from Highway 550 near Cabezon, NM"
             class="cover-photo"
           />
+          <div class="cover-photo-text-box">
+            <p>Thank you to everyone who entered the Surprise Spring Raffle!</p>
+            <p>The 3rd place photo is featured here on the cover!</p>
+            <p>Enjoy this piece of New Mexico from a fellow NMPSIA member.</p>
+            <p class="bold">
+              Photo was captured from Hwy 550 of Cabezon, NM.
+              <br />Photo credit: M. Catey
+            </p>
+          </div>
         </div>
       </header>
 
       <!------------ STILL ON COVER PAGE -------------->
-      <!-- What's Inside / Page 1 content summary -->
       <section
-        class="newsletter-section newsletter-intro-list"
+        class="newsletter-section"
         aria-labelledby="whats-inside-heading"
       >
-        <div class="two-column">
+        <div class="two-column wide-left">
           <div>
             <h2 id="whats-inside-heading">What's Inside</h2>
             <ul>
               <li>
-                <a href="#benefits-corner-heading"
-                  ><strong>Benefits Corner</strong>: It's Open/Switch Season!</a
-                >
-              </li>
-              <li>
                 <a href="#benefits-101-heading"
-                  ><strong>Benefits 101</strong>: Open/Switch - Making a Choice
-                  That Fits Your Lifestyle</a
+                  ><strong>Benefits 101</strong>: Asking the Right Questions</a
                 >
               </li>
               <li>
-                <a href="#added-value-heading"
-                  >Added Value to Your Benefits: No-Cost Programs</a
+                <a href="#program-guide-heading"
+                  >Program Guide, Take Some Time to Browse</a
                 >
               </li>
               <li>
-                <a href="#open-enrollment-webpage"
-                  >NMPSIA Open/Switch Enrollment Webpage</a
+                <a href="#health-check-in-heading"
+                  >A New Year's Health Check-In</a
                 >
               </li>
               <li>
-                <a href="#mybenefits-portal-heading"
-                  >NMPSIA MyBenefits Portal Login</a
+                <a href="#summary-of-benefits-heading"
+                  >Getting the Most Out of Your Summary of Benefits</a
                 >
               </li>
               <li>
-                <a href="#wellness-spotlight-heading"
-                  ><strong>Wellness Spotlight</strong>: Embrace Fall</a
+                <a href="#wellness-home-heading"
+                  ><strong>Wellness Spotlight</strong>: Bring Wellness Home</a
                 >
               </li>
               <li>
-                <a href="#embrace-the-season-section"
-                  >Embracing Fall Tips and Tools</a
+                <a href="#warming-wellness-heading"
+                  >The Art of Warming with Wellness, NM Style</a
                 >
               </li>
-              <li>
-                <a href="#walktober-heading"
-                  >Don’t Miss Walktober, NMPSIA Annual Walking Event!</a
-                >
-              </li>
-
               <li>
                 <a href="#recipe-heading"
-                  >Recipe: Pumpkin Date Cookie (Dairy Free, Vegan & Easy)</a
+                  >Recipe: Turmeric Latte (Golden Milk Tea) &ndash; a must
+                  try!</a
                 >
               </li>
               <li>
-                <a href="#risk-resource-heading"
-                  ><strong>Risk Resource</strong>: Poms & Associates'
-                  Restorative Practices Program</a
-                >
-              </li>
-              <li>
-                <a href="#no-cost-training-heading"
-                  >No-Cost, Regional Cybersecurity Tabletop Exercise Training</a
+                <a href="#winter-is-coming-heading"
+                  ><strong>Risk Resource</strong> with Poms: "Winter is
+                  coming..."</a
                 >
               </li>
             </ul>
           </div>
 
-          <aside class="callout" aria-labelledby="mark-calendar-heading">
-            <div style="display: flex; align-items: center; gap: 0.5rem">
-              <img
-                src="./images/newsletters/megaphone-transparent.png"
-                alt="Megaphone icon, decorative"
-                style="width: 2rem; height: 2rem"
-              />
-              <h2 id="mark-calendar-heading" style="color: #fff">
-                Mark Your Calendar!
-              </h2>
-            </div>
-            <div
-              style="
-                background-color: #ffedbd;
-                color: #723c16;
-                padding: 1rem;
-                border-radius: 0.5rem;
-                margin-top: 1.75rem;
-                font-size: 1.2rem;
-              "
-            >
-              <p>
-                <strong>Open/Switch Enrollment Period</strong>: October 1 -
-                October 30, 2026
-              </p>
-              <p>Benefits elected are effective January 1, 2027</p>
-            </div>
+          <aside class="new-year-banner" aria-label="New Year greeting">
+            <p>Wishing you a happy, healthy, and wonderful New Year!</p>
           </aside>
         </div>
 
@@ -917,13 +558,12 @@
         >
           <img
             src="./images/newsletters/camera-icon.png"
-            alt="Camera icon, decorative"
+            alt=""
             style="width: 2.5rem; height: 2.5rem; object-fit: contain"
           />
           <p class="small-text">
-            We would love to feature your photo in the next NMPSIA newsletter!
-            You can submit landscape photos taken in New Mexico for a chance to
-            win prizes and have your photo featured. Email your pictures to
+            We would love to feature your photo in the NMPSIA newsletter! Email
+            your pictures to
             <a href="mailto:KAYLYNN.ROYBAL@PSIA.NM.GOV"
               >KAYLYNN.ROYBAL@PSIA.NM.GOV</a
             >.
@@ -933,342 +573,350 @@
         <p class="page-number" aria-hidden="true">Page 1</p>
       </section>
 
-      <!-- Benefits Corner - Page 2 -->
+      <!------------ BENEFITS CORNER - PAGE 2 -------------->
       <section
         class="newsletter-section"
         aria-labelledby="benefits-corner-heading"
       >
-        <p class="section-label large">Benefits Corner</p>
-        <h2 id="benefits-corner-heading">It's Open/Switch Enrollment</h2>
-        <img
-          src="./images/newsletters/open-enrollment-block-letters-custom.png"
-          alt="Open Enrollment block letters, decorative image"
-          class="img-fluid"
-        />
-        <article aria-labelledby="benefits-101-heading">
-          <h3 id="benefits-101-heading" class="montserrat-heading">
-            Open/Switch is October 1 - October 30, 2026
-          </h3>
-          <p class="bold italic montserrat text-danger">
-            Benefits elected are effective January 1, 2027.
-          </p>
-          <p class="my-3 montserrat">
-            <strong>Note:</strong> Employer contribution is 80% regardless of
-            salary for school districts and charter schools.
-          </p>
-          <p class="my-3 montserrat">
-            Before you choose to keep your elections as is and move on with your
-            day, take a few extra minutes to make sure your benefits still fit
-            your life.
-          </p>
-          <div class="bonus-box">
-            <h4 class="montserrat-heading">The Coffee Test</h4>
-            <p class="montserrat">
-              <strong
-                >You wouldn't buy a year's worth of coffee without thinking
-                about it, right? Well, Open/Switch enrollment is deciding how
-                you'll pay for healthcare for the next 12 months.</strong
-              >
-            </p>
-            <div class="d-flex gap-3 align-items-start">
-              <img
-                src="./images/newsletters/coffee-by-davey-gravy.png"
-                alt="Coffee in a mug"
-                class="benefits-corner-image"
-              />
-              <div class="text-column">
-                <h4 class="bold montserrat">
-                  Imagine your favorite coffee shop offers two ways to pay...
-                </h4>
-                <p><b>Option 1</b>: Pay $6 every time you order a coffee.</p>
-                <p><b>Option 2</b>: Pay $30 a month for 7 cups of coffee.</p>
-              </div>
-            </div>
-            <div class="blurb">
-              <div class="heading-flex">
-                <img
-                  src="./images/newsletters/lightbulb-on-24.svg"
-                  alt="Lightbulb icon, decorative"
-                />
-                <h4 class="bold">Which option is better?</h4>
-              </div>
-              <p class="ms-2">
-                The answer depends on how often you drink coffee. If you only
-                stop in once or twice a month, paying as you go probably makes
-                sense. But if you're there every weekday, the monthly option
-                could save you money.
-              </p>
-            </div>
-            <div class="blurb">
-              <div class="heading-flex">
-                <img
-                  src="./images/newsletters/scale-balanced-24.svg"
-                  alt="Scale balanced icon, decorative"
-                />
-                <h4 class="bold">
-                  Choosing a medical plan works much the same way.
-                </h4>
-              </div>
-              <p class="ms-2">
-                A <strong>lower-premium</strong> plan may be a great fit if you
-                don't expect to use many healthcare services.
-              </p>
-              <p class="ms-2">
-                A <strong>higher-premium</strong> plan may cost more each
-                paycheck, but it can reduce what you pay when you visit the
-                doctor, fill prescriptions, or need other medical care
-              </p>
-            </div>
-            <div class="blurb">
-              <div class="heading-flex">
-                <img
-                  src="./images/newsletters/bullseye-arrow-24.svg"
-                  alt="Bullseye arrow icon, decorative"
-                />
-                <p class="mt-0 ms-2">
-                  <a
-                    href="https://nmpsia.com/PDFs/Updated_2027_NMPSIA_Side_by_Side_Comparison.pdf"
-                    target="_blank"
-                    >The best choice for you isn't necessarily the one with the
-                    lowest premium. It's the one that best matches how you
-                    expect to use your benefits in the coming year.</a
-                  >
-                </p>
-              </div>
-            </div>
-          </div>
+        <h2 id="benefits-corner-heading" class="section-label">
+          Benefits Corner
+        </h2>
 
-          <!------------- Added Value to your Benefits -------------->
-          <div class="two-column">
-            <div class="column blurb custom-border p-3">
-              <h4 class="montserrat-heading" id="added-value-heading">
-                <span class="uppercase">Added value to your benefits</span>:
-                No-Cost Programs
-              </h4>
-              <ul>
-                <li>24/7 Nurse Advice Line</li>
-                <li>$0 Behavioral Health Programs (for innetwork services)</li>
-                <li>Customized Wellness Plan</li>
-                <li>Diabetes Prevention and Weight Management Programs</li>
-                <li>$0 for diabetes supplies from Approved Formulary</li>
-                <li>$0 blood pressure cuffs</li>
-                <li>Health Coaching</li>
-                <li>Incentive & Rewards Programs</li>
-                <li>Mindfulness Based Stress Reduction Programs</li>
-                <li>Monthly Communication & Topics</li>
-                <li>Monthly Skill Builders</li>
-                <li>Self-Directed Courses and Self-Help Tools</li>
-                <li>Tobacco Cessation Programs</li>
-                <li>Chronic Disease Programs</li>
-                <li>Wellness Ambassador Program</li>
-                <li>Health & Wellness Challenges</li>
-              </ul>
-            </div>
-            <div class="column blurb custom-border p-3" style="height: auto">
-              <h4 class="montserrat-heading" id="open-enrollment-webpage">
-                <span class="uppercase"
-                  >Visit the NMPSIA Open/Switch Enrollment Page for</span
-                >:
-              </h4>
-              <ul>
-                <li>Carrier Benefit Video Presentations</li>
-                <li>$0 Behavioral Health Programs (for innetwork services)</li>
-                <li>Summary of Benefits</li>
-                <li>Rate Sheets</li>
-                <li>Wellness Offerings</li>
-                <li>List of Documents you need to enroll</li>
-                <li>dependents (Program Guide)</li>
-                <li>Added Value Benefits And More!</li>
-              </ul>
-            </div>
-          </div>
-          <div id="mybenefits-login-link" class="blurb custom-border">
-            <h5 class="montserrat-heading" id="mybenefits-portal-heading">
-              <a href="https://nmpsiaonline.nmpsia.com/" target="_blank"
-                >MyBenefits Portal Login</a
-              >
-            </h5>
-            <p class="bold p-3" style="background-color: #e08516cb">
-              Reminder: If you have any issues logging into your MyBenefits
-              Portal please reach out to EASI Edu at 1-800-233-3164
-            </p>
-          </div>
+        <article
+          class="winter-box ice"
+          aria-labelledby="benefits-101-heading"
+        >
+          <h3 id="benefits-101-heading" class="montserrat-heading">
+            Benefits 101: Asking the Right Questions
+          </h3>
+          <p class="bold">
+            When it comes to benefits, asking specific questions will help get
+            you the information you actually need when you need it! Insurance
+            terminology can be confusing and sometimes the words we use when
+            talking to a provider can make a big difference.
+          </p>
+          <p class="bold mb-3">Check out these examples!</p>
+
+          <ul class="question-swap">
+            <li>
+              <p class="instead">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                <span
+                  ><span class="visually-hidden">Instead of: </span
+                  ><q>Do you take my insurance?</q></span
+                >
+              </p>
+              <p class="try">
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                <span
+                  ><span class="visually-hidden">Ask: </span>"Are you
+                  in-network with (name your insurance carrier)?"</span
+                >
+              </p>
+              <p class="why">
+                Most providers will 'take' any insurance, bill them and then
+                bill you the balance. This is not the same as being in-network
+                with your insurance. Always verify their network status.
+              </p>
+            </li>
+            <li>
+              <p class="instead">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                <span
+                  ><span class="visually-hidden">Instead of: </span
+                  ><q>What will I owe for the recommended treatment?</q></span
+                >
+              </p>
+              <p class="try">
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                <span
+                  ><span class="visually-hidden">Ask: </span>"I would like to
+                  request a pre-determination to understand what I will owe for
+                  the recommended treatment."</span
+                >
+              </p>
+              <p class="why">
+                A predetermination is a request to the health plan to review a
+                planned service and provide information about how the service
+                will be covered before you receive it.
+              </p>
+            </li>
+            <li>
+              <p class="instead">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                <span
+                  ><span class="visually-hidden">Instead of: </span
+                  ><q>I need to see the doctor, it has been a year.</q></span
+                >
+              </p>
+              <p class="try">
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                <span
+                  ><span class="visually-hidden">Ask: </span>"I would like to
+                  schedule my annual wellness exam."</span
+                >
+              </p>
+              <p class="why">
+                Claim coding matters more than you think and it's based on what
+                you ask for when scheduling. An annual wellness visit is $0 to
+                you, while an office visit carries a copay.
+              </p>
+            </li>
+          </ul>
         </article>
+
+        <p class="reconsideration-banner">
+          To request a reconsideration review for a denied enrollment, the
+          employee along with their employer may contact
+          <a href="mailto:leslie.martinez@psia.nm.gov"
+            >Leslie.Martinez@psia.nm.gov</a
+          >.
+        </p>
+
+        <div class="two-column">
+          <article
+            class="winter-box"
+            aria-labelledby="health-check-in-heading"
+          >
+            <h3 id="health-check-in-heading" class="text-center">
+              A New Year's Health Check-In
+            </h3>
+            <p>
+              January has a way of making us think about the future. We make
+              plans. We set goals. We clean out closets, organize calendars and
+              decide this is finally the year we're going to take better care
+              of ourselves. But when it comes to health, perhaps the best place
+              to start isn't with a resolution. It's with a check-in.
+            </p>
+            <p class="bold mt-3">
+              Take charge of your next appointment. Don't just show up. Bring a
+              list.
+            </p>
+            <p class="bold">Before your visit, write down:</p>
+            <ul>
+              <li>Any changes you've noticed in your health</li>
+              <li>Questions you've been putting off</li>
+              <li>Medications and supplements you're taking</li>
+              <li>Your family health history, if anything has changed</li>
+              <li>How you're sleeping</li>
+              <li>How you're feeling emotionally</li>
+              <li>How much you're moving</li>
+              <li>
+                Any screenings or vaccinations you're unsure you're due for
+              </li>
+            </ul>
+            <p class="text-center">
+              You don't need a perfect health journal. A few notes on your
+              phone will do.
+            </p>
+          </article>
+
+          <div>
+            <article
+              class="winter-box program-guide-box"
+              aria-labelledby="program-guide-heading"
+            >
+              <h3 id="program-guide-heading" class="text-center">
+                <a
+                  href="https://nmpsia.com/pdfs/2026-NMPSIA-Program-Guide-R.pdf"
+                  target="_blank"
+                  >NMPSIA 2026 Program Guide</a
+                >
+              </h3>
+              <p class="bold text-center">
+                Get benefit and carrier information when you need it!
+              </p>
+              <ul class="check-list">
+                <li>
+                  <i class="fa-solid fa-square-check" aria-hidden="true"></i>
+                  Make informed decisions when enrolling.
+                </li>
+                <li>
+                  <i class="fa-solid fa-square-check" aria-hidden="true"></i>
+                  Understand your benefits.
+                </li>
+                <li>
+                  <i class="fa-solid fa-square-check" aria-hidden="true"></i>
+                  Know where to get support, year-round.
+                </li>
+              </ul>
+            </article>
+
+            <article
+              class="winter-box lavender"
+              aria-labelledby="summary-of-benefits-heading"
+            >
+              <h3 id="summary-of-benefits-heading">
+                Getting the Most Out of Your Benefits
+              </h3>
+              <p>
+                <strong class="italic">Know Your Benefits:</strong> Use the
+                Summary of Benefits to confirm what you should pay based on the
+                NMPSIA specific plan design and the contracted rate. You can
+                find the Summary of Benefits for each carrier on the
+                <a href="https://nmpsia.com/benefits.html">carrier contact page</a
+                >! Just click 'View Details' on the carrier's tile. Here you'll
+                find the Summary of Benefits that you can reference when paying
+                a bill or visiting a provider office.
+              </p>
+            </article>
+          </div>
+        </div>
 
         <p class="page-number" aria-hidden="true">Page 2</p>
       </section>
 
-      <!-------------- Wellness Spotlight - Page 3 ------------------>
+      <!------------ WELLNESS SPOTLIGHT - PAGE 3 -------------->
       <section
         class="newsletter-section"
         aria-labelledby="wellness-spotlight-heading"
       >
-        <p class="section-label large">Wellness Spotlight</p>
+        <h2 id="wellness-spotlight-heading" class="section-label">
+          Wellness Spotlight
+        </h2>
 
-        <article aria-labelledby="embrace-the-season-section">
-          <div class="fall-background-image" id="embrace-the-season-section">
-            <div class="">
-              <h2 id="wellness-spotlight-heading">Embrace the Fall Season!</h2>
-              <p>
-                Fall isn't just pumpkin spice latte season (no matter how
-                delicious they are), <b>it's also brain-boosting season</b>.
-                <br />As daylight shifts and temperatures drop, your nervous
-                system gets a gentle nudge to recalibrate. Cooler air wakes up
-                your senses, changing light patterns spark creativity, and those
-                crunchy leaves? They offer free stress relief, courtesy of
-                sensory grounding! This fall do the things you love, that bring
-                you joy and that support your health and wellness!
-              </p>
-            </div>
-            <div>
-              <h2>Try these ideas to help</h2>
-              <div class="tips">
-                <div class="tip-card dreamsicle">
-                  <h3>Step outside and crunch leaves</h3>
-                  <p>
-                    Sensory grounding like this helps reduce stress and bring
-                    your mind back to the present moment.
-                  </p>
-                </div>
-                <div class="tip-card daisy">
-                  <h3>Create Something Seasonal</h3>
-                  <p>
-                    If it makes you smile, lean into it. Carve a pumpkin with
-                    friends or family, decorate your space with fall colors, or
-                    make a simple DIY craft. Creative expression supports mood
-                    regulation and strengthens social connection
-                  </p>
-                </div>
-                <div class="tip-card earth">
-                  <h3>Enjoy a Fall Treat Without Overthinking It</h3>
-                  <p>
-                    Grab a caramel apple, sip a warm drink, or enjoy a seasonal
-                    soup. Nourishing yourself with foods tied to comfort and
-                    tradition can boost emotional wellbeing.
-                  </p>
-                </div>
-                <div class="tip-card sage">
-                  <h3>Build Micro‑Routines for Calm</h3>
-                  <p>
-                    Tiny habits can have an outsized impact this time of year.
-                    Try an evening wind‑down routine, five minutes of
-                    journaling, sit outside while focusing on your breathing or
-                    a short gratitude moment while you watch the leaves change.
-                  </p>
-                </div>
-                <div class="tip-card apple">
-                  <h3>Bring Community Into Your Wellness</h3>
-                  <p>
-                    Walk with a neighbor, visit a local fall festival, or share
-                    a fall recipe with a friend. Across global health
-                    traditions, community engagement is one of the most powerful
-                    protective factors for mental wellness
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
+        <article
+          class="winter-box ice"
+          aria-labelledby="wellness-home-heading"
+        >
+          <h3 id="wellness-home-heading" class="montserrat-heading">
+            Bring Wellness Home
+          </h3>
+          <p class="text-center">
+            <strong>Your home can gently tell your brain</strong>
+            <br /><em>"It's time to slow down."</em> <br />And that doesn't
+            require an aromatherapy diffuser, designer furniture, an in-home
+            gym, a sauna, or a $200 weighted blanket.
+          </p>
+          <p class="text-center bold mt-3">
+            You likely already have what you need to create a little more
+            wellness at home!
+          </p>
+          <p class="text-center bold italic small-text">
+            5-10 minutes. No shopping or shipping required to create calm.
+          </p>
+          <ul>
+            <li>
+              <strong>Unplug.</strong> Take a break from your phone, technology
+              and TV.
+            </li>
+            <li>
+              <strong>Soften the light.</strong> Dim the lights. Use a lamp or
+              natural light when possible.
+            </li>
+            <li>
+              <strong>Breathe in some fresh air.</strong> Open the curtains,
+              crack a window, or step outside for a few minutes.
+            </li>
+            <li>
+              <strong>Warm up.</strong> Enjoy a warm drink. Herbal tea, hot
+              coffee, or cider. Allow the warmth to relax your body and mind.
+            </li>
+            <li>
+              <strong>Nourish your mind.</strong> Read a new or familiar book,
+              do a crossword puzzle or organize a small space in your home.
+            </li>
+            <li>
+              <strong>Move gently.</strong> Create space to simply stretch your
+              body.
+            </li>
+          </ul>
         </article>
 
-        <article aria-labelledby="walktober-heading">
-          <h3 id="walktober-heading">You won't want to miss WALKTOBER!</h3>
-
-          <div class="three-column">
-            <div class="">
+        <article
+          class="winter-box warming-box"
+          aria-labelledby="warming-wellness-heading"
+        >
+          <h3 id="warming-wellness-heading" class="italic">
+            The Art of Warming with Wellness
+          </h3>
+          <div class="two-column mt-0">
+            <div>
+              <p class="bold">
+                In New Mexico, winter wellness can begin in the kitchen. Chile,
+                red or green, is a signature of our beautiful state and a
+                natural way to bring warmth, flavor, and tradition to winter
+                meals. Pairing chile with nourishing, slow-cooked foods like
+                beans, squash, corn, posole, and seasonal vegetables for meals
+                is something you already do that can become a more meaningful
+                wellness practice.
+              </p>
+              <p class="bold italic mt-3">
+                Sometimes the most nourishing thing we can give, or receive, is
+                a warm meal, a little time, and a place at the table.
+              </p>
+            </div>
+            <div>
+              <p class="bold italic">
+                We don't always need to add something new to our lives to feel
+                better. Sometimes we need to experience the familiar more
+                intentionally.
+              </p>
               <p>
-                Mark your calendar, lace up your walking shoes, rally your
-                favorite co-workers!
+                <strong>Create a "Winter Warming Bowl":</strong> a simple,
+                nourishing bowl built around a warm grain or posole base, beans
+                or another protein, seasonal vegetables, and New Mexican red or
+                green chile.
+                <strong class="italic"
+                  >But the real ingredient is intention. Set the table. Put
+                  away the phone. Pour something warm. Share the meal. Ask
+                  someone how they really are.</strong
+                >
               </p>
-              <a href="https://nmpsia.walktober.com/welcome" target="_blank"
-                >Get more information HERE.</a
-              >
-            </div>
-            <div class="">
-              <p class="text-center">
-                This year’s event is packed with weekly challenges, prizes,
-                friendly competition, and tons of feel‑good inspiration. And
-                returning this year is the highly successful "<b
-                  >Walking Mindfully</b
-                >" with Michelle Duval! This is a way to turn your daily steps
-                into moments of calm, rest, and reset.
-              </p>
-            </div>
-            <div class="">
-              <img
-                src="./images/newsletters/walking-in-the-fall-yall.png"
-                alt="Decorative image of person walking on a trail in autumn"
-                class="img-fluid"
-              />
             </div>
           </div>
+          <p class="small-text mt-3">
+            Brought to you by NMPSIA Wellness.
+            <a href="wellness.html">Explore NMPSIA wellness programs</a>.
+          </p>
         </article>
 
-        <article class="seasonal-color-panel" aria-labelledby="recipe-heading">
-          <h2 id="recipe-heading">
-            Pumpkin Date Cookies (Dairy Free and Vegan)
-          </h2>
+        <article class="winter-box" aria-labelledby="recipe-heading">
+          <h3 id="recipe-heading">Turmeric Latte (Golden Milk Recipe)</h3>
+          <p class="italic">
+            Health benefits of turmeric aside, a mug of this comforting Golden
+            Milk tea is also just the perfect way to cozy up at the end of a
+            long day. Some find it's reminiscent of a chai latte - warming and
+            a bit spicy. Take this recipe and customize however you'd like!
+          </p>
 
-          <div class="two-column recipe-layout">
-            <div>
-              <ul>
-                <li>3/4 cup whole wheat flour</li>
-                <li>1 1/2 cups old fashioned rolled oats</li>
-                <li>1/4 cup ground flaxseed</li>
-                <li>1 tsp pumpkin pie spice</li>
-                <li>1/2 tsp sea salt</li>
-                <li>1/2 tsp baking soda</li>
-              </ul>
-            </div>
-            <div>
-              <ul>
-                <li>1 cup canned pureed pumpkin</li>
-                <li>1/2 cup maple syrup</li>
-                <li>1/3 cup walnuts, roughly chopped</li>
-                <li>
-                  1/3 cup dates (about 4 dates), pits removed and roughly
-                  chopped into large pieces
-                </li>
-                <li>1/3 cup unsweetened shredded coconut</li>
-              </ul>
-            </div>
-            <figure class="recipe-image">
-              <img
-                src="./images/newsletters/cookies.jpeg"
-                alt="Pumpkin date cookies"
-              />
-            </figure>
+          <h4>Ingredients</h4>
+          <div class="two-column mt-0">
+            <ul class="mb-0">
+              <li><strong>1 cup</strong> almond milk or coconut milk</li>
+              <li><strong>1 teaspoon</strong> honey (if desired)</li>
+              <li><strong>1/4 teaspoon</strong> ground turmeric</li>
+              <li><strong>1/4 teaspoon</strong> ground ginger</li>
+            </ul>
+            <ul class="mb-0">
+              <li><strong>1/8 teaspoon</strong> ground cinnamon</li>
+              <li><strong>1/2 teaspoon</strong> pure vanilla extract</li>
+              <li><strong>1/2 teaspoon</strong> coconut oil</li>
+            </ul>
           </div>
+          <p class="small-text">
+            <strong>Note:</strong> Coconut oil has been found to help increase
+            the absorption of curcumin, the beneficial anti-inflammatory
+            compound found in turmeric.
+          </p>
 
-          <h3>Directions</h3>
+          <h4>Directions</h4>
           <ol>
             <li>
-              Preheat oven to 350 degrees. Line a large baking sheet with a
-              sheet of parchment paper.
+              Set a small saucepan over low heat. Add milk, honey, turmeric,
+              ginger, cinnamon and stir until combined.
             </li>
             <li>
-              In a large mixing bowl, mix together with a large spoon the flour,
-              oats, ground flaxseed, pumpkin pie spice, sea salt and baking
-              soda. Set aside.
+              Bring to steaming, just below a simmer. Do not let it come to a
+              boil. Stir occasionally for 10 minutes.
             </li>
             <li>
-              In a small bowl, whisk together the pureed pumpkin and maple
-              syrup.
+              Remove from heat. Stir in the vanilla and coconut oil. Taste and
+              add additional honey if desired.
             </li>
             <li>
-              Add the pumpkin and maple syrup mixture to the larger bowl with
-              the oats mixture. Mix everything well. Add the chopped walnuts,
-              chopped medjool dates and shredded coconut to the mixture, and mix
-              everything well.
-            </li>
-            <li>
-              Using a tablespoon, place cookie dough on the parchment covered
-              baking sheet, placing about a tablespoon and a half of the dough
-              for each cookie and placing cookies an inch or so apart.
-            </li>
-            <li>
-              Bake for about 18 minutes and remove from the oven. Allow the
-              cookies to cool before storing them in a covered container for up
-              to 5 days.
+              Use a frother to froth the tea, if desired. Pour into a mug and
+              spoon the froth over the top. Serve.
             </li>
           </ol>
         </article>
@@ -1276,151 +924,166 @@
         <p class="page-number" aria-hidden="true">Page 3</p>
       </section>
 
-      <!-- Risk Resource - Page 4 -->
+      <!------------ RISK RESOURCE - PAGE 4 -------------->
       <section
         class="newsletter-section"
         aria-labelledby="risk-resource-heading"
       >
-        <p class="section-label large">Risk Resource</p>
-        <h2 id="risk-resource-heading">
-          Restorative Practices and Stress Reduction
-        </h2>
+        <h2 id="risk-resource-heading" class="section-label">Risk Resource</h2>
 
-        <div class="news-grid-layout">
-          <div class="a blurb custom-border p-2">
-            <div class="d-flex align-items-center py-2">
-              <img
-                src="./images/Logo_POMS.png"
-                alt="Poms & Associates logo"
-                class="img-fluid"
-                style="width: 120px; height: auto"
-              />
-              <h3 class="my-0">Restorative Practices</h3>
-            </div>
-            <p>
-              Did you know, Poms & Associates offers a Restorative Practices
-              Program?
-            </p>
-            <p>
-              In the past, schools primarily focused on traditional
-              “zerotolerance” policies, which rely on exclusionary and punitive
-              disciplinary practices. The disparities this creates can be seen
-              in dropout and graduation rates, referrals to special and gifted
-              education programs, and differences in school funding and
-              resources.
-            </p>
-            <p>
-              Alternatively, Restorative Practices promote inclusiveness,
-              relationship-building, and problem-solving through methods such as
-              circle conversations for teaching and conflict resolution, and
-              conferences that bring victims, offenders, and their supporters
-              together to address wrongdoing. Instead of punishment, students
-              are encouraged to reflect on and take responsibility for their
-              actions and develop plans to repair harm.
-            </p>
-            <p>
-              Another key component is ensuring every student has a trusted
-              adult at school, which strengthens safety, wellbeing, and academic
-              success.
-            </p>
-            <p class="italic">
-              Poms & Associates works with districts throughout our state to
-              implement Restorative Practices.
-            </p>
-            <p class="testimonial text-center p-2 bold">
-              "This work has strengthened our school culture by providing
-              students with opportunities to reflect on their actions, take
-              responsibility, repair relationships, and remain engaged in their
-              learning..."
-              <br />
-              <span class="small-text italic">
-                - Penasco Superintendent Michelle Gonzales</span
-              >
-            </p>
-            <div class="blurb image-background p-3">
-              <p class="small-text">
-                Because of Restorative Practices, schools across our state have
-                seen success, including the following:
-              </p>
-              <p>Taos Middle School: 42% decrease in discipline referrals</p>
-              <p>
-                Dexter Middle School: 60% reduction in physical aggression or
-                fighting
-              </p>
-              <a
-                href="https://nmpsia.com/PDFs/poms-risk-docs/Restorative%20Practices%20Flyer%20Poms%202026.pdf"
-                target="_blank"
-                >Download the flyer to learn more</a
-              >
-              <p>
-                OR contact
-                <a href="mailto:dwalter@pomsassoc.com" target="_blank"
-                  >Darron Walter</a
-                >, Safety and Security Consultant.
-              </p>
-            </div>
-          </div>
-          <div class="blurb custom-border p-3">
-            <h3 class="my-0" id="no-cost-training-heading">
-              Sign up today! No-Cost, Regional Cybersecurity Tabletop Exercise
-              Training
-            </h3>
-            <p>
-              Poms and Associates in partnership with NMPSIA and other state
-              agencies will hold
-              <strong>6 Cybersecurity Tabletop Exercise trainings</strong>. The
-              trainings will be held in
-              <strong>each region of the state</strong>, throughout the month of
-              <strong>October</strong>. The training includes a hands-on,
-              scenario-based cybersecurity tabletop exercise designed
-              specifically for higher education, public, and charter schools.
-              Register today, and select the location and date you would like to
-              attend. The address and other details will be sent in a follow up
-              email closer to the event.
-            </p>
-            <a
-              href="https://forms.monday.com/forms/b21f085822c955adcb46bed4eb351c33?r=use1"
-              target="_blank"
-              >Register here!</a
-            >
-          </div>
-          <div class="blurb custom-border p-2">
-            <div class="d-flex align-items-center py-2 justify-content-between">
-              <h3 class="my-0">Reducing Stress</h3>
-              <img
-                src="./images/newsletters/stress.jpeg"
-                alt="decorative icon"
-                class="img-fluid"
-                style="width: 40px; height: auto"
-              />
-            </div>
-            <p>
-              The beginning of a new school year can be a stressful time for
-              school staff. While stress can give you a rush of energy when it’s
-              needed most, if it lasts a long time, a condition known as chronic
-              stress can become harmful rather than helpful. The National
-              Institutes of Health published the list below to help you relieve
-              some stress.
-            </p>
-            <ul>
-              <li>Get enough sleep</li>
-              <li>Exercise regularly</li>
-              <li>Build a social support network</li>
-              <li>Set priorities</li>
-              <li>Think positive</li>
-              <li>Try relaxation methods like meditation or deep breathing</li>
-              <li>
-                <strong>Most importantly, don’t be afraid to seek help.</strong>
-              </li>
-            </ul>
-
-            <p>
-              Your mental health is important! <strong>988</strong> connects
-              people in crisis to trained behavioral health counselors. This
-              service is available in New Mexico.
-            </p>
-          </div>
+        <div class="d-flex align-items-center gap-3 mt-3">
+          <a href="risk.html">
+            <img
+              src="./images/Logo_POMS.png"
+              alt="Poms &amp; Associates, NMPSIA Risk Division"
+              class="img-fluid"
+              style="width: 160px; height: auto"
+            />
+          </a>
         </div>
+
+        <article
+          class="winter-box risk-box"
+          aria-labelledby="winter-is-coming-heading"
+        >
+          <h3 id="winter-is-coming-heading" class="text-center">
+            Winter is coming... Time to prepare your school!
+          </h3>
+
+          <h4>About</h4>
+          <p>
+            A strong El Niño pattern is locked in across the Pacific Ocean.
+            This shifts the main storm track directly over the Southwest from
+            December 2026 through March 2027, stretching into early spring.
+          </p>
+          <p>
+            As a result, New Mexico can expect a wetter-than-usual winter with
+            more rain and snow.
+          </p>
+          <p>
+            While historically considered a drought buster, past El Niño events
+            have driven some of New Mexico's most costly weather-related
+            property losses, increasing damages by 3 to 8 times above normal
+            years.
+          </p>
+
+          <h4>What Should Your District or Charter Do?</h4>
+          <ul>
+            <li>
+              Inspect roofs, gutters, downspouts, and walkways to prevent leaks
+              and icy foot traffic.
+              <ul>
+                <li>
+                  Many older school buildings in rural districts are vulnerable
+                  to structural stress from heavy, wet "El Niño snow."
+                </li>
+              </ul>
+            </li>
+            <li>
+              Ensure all thermostats work and are set to at least 55 degrees.
+              Anything less increases the risk of pipe freezing, including the
+              automatic fire suppression systems.
+              <ul>
+                <li>
+                  Test and service heating systems and boilers. Ensure that
+                  exterior pipes are properly insulated to prevent
+                  "burst-and-flood" scenarios common during
+                  high-moisture/low-temperature cycles.
+                </li>
+              </ul>
+            </li>
+            <li>
+              Stock up on salt and test snow-clearing equipment for bus loops
+              and parking lots.
+            </li>
+            <li>
+              For buses: Audit all bus heaters, defrosters, and tire treads.
+              Districts in higher elevations should ensure that automatic tire
+              chains or "on-spot" systems are functional.
+              <ul>
+                <li>
+                  Map every "low-water crossing" on district routes and
+                  establish "hard-stop" triggers for when a road is deemed
+                  impassable.
+                </li>
+                <li>
+                  Conduct mandatory "Turn Around Don't Drown" refresher training
+                  for all bus drivers.
+                </li>
+              </ul>
+            </li>
+            <li>
+              Review weather delay and closure plans, and test parent
+              notification lists.
+              <ul>
+                <li>
+                  Ensure mass alert systems are operational and can handle high
+                  traffic.
+                </li>
+                <li>
+                  Review and audit remote work protocols and audit all
+                  technology.
+                </li>
+              </ul>
+            </li>
+            <li>
+              Keep indoor gym spaces ready for recess and PE on heavy rain or
+              severe cold days.
+            </li>
+          </ul>
+
+          <h4>Remember:</h4>
+          <ul class="remember-list">
+            <li>Inspect</li>
+            <li>Prepare</li>
+            <li>Audit Systems</li>
+          </ul>
+
+          <a
+            class="download-link"
+            href="https://nmpsia.com/pdfs/poms-risk-docs/Winter-Weather-Checklist-New.pdf"
+            target="_blank"
+          >
+            <i class="bx bxs-file-pdf" aria-hidden="true"></i>
+            Download the Full Winter Weather Checklist (PDF)
+          </a>
+        </article>
+
+        <article
+          class="winter-box lavender"
+          aria-labelledby="trainings-heading"
+        >
+          <h3 id="trainings-heading">Available Trainings</h3>
+          <p>
+            A full list of available trainings can be found
+            <a
+              href="https://nmpsia.com/pdfs/poms-risk-docs/Poms-Associates-Training-Catalog-Abbreviated-August-2023.pdf"
+              target="_blank"
+              >in the Poms &amp; Associates training catalog</a
+            >! Trainings include:
+          </p>
+          <ul class="training-list">
+            <li>Diversity, Equity, and Inclusion Practices: Staff-to-Student</li>
+            <li>FERPA: Confidentiality of Records</li>
+            <li>Hazing Prevention in K12 Environments</li>
+            <li>HIPAA Overview</li>
+            <li>Playground Maintenance &amp; Inspection</li>
+            <li>Playground Supervision</li>
+            <li>Sexual Harassment: Staff-to-Staff</li>
+            <li>Student Alcohol and Substance Abuse</li>
+            <li>Bloodborne Pathogen Exposure Prevention</li>
+            <li>Cybersecurity Overview</li>
+            <li>
+              Cybersecurity Awareness for Employees: End-User Best Practices
+            </li>
+            <li>
+              Cybersecurity Awareness for Employees: Security Awareness
+              Essentials
+            </li>
+            <li>Cybersecurity Awareness for Employees: Social Engineering</li>
+            <li>Diversity, Equity, and Inclusion Practices: Staff-to-Staff</li>
+          </ul>
+        </article>
 
         <p class="page-number" aria-hidden="true">Page 4</p>
       </section>
